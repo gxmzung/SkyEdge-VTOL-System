@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# ROS2
+build/
+install/
+log/
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# PX4 logs
+*.ulg
+
+# OS
+.DS_Store
+Thumbs.db
+
