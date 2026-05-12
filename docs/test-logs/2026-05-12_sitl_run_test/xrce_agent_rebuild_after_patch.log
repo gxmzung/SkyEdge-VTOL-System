@@ -1,0 +1,517 @@
+ Image docker-xrce_agent Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 618B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from xrce_agent.Dockerfile
+#2 transferring dockerfile: 780B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/ros:humble
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/ros:humble@sha256:eca228a2dcdf0e8ce6db4501d14ffd53065bea71cd96778c53a02118931f0863
+#5 resolve docker.io/library/ros:humble@sha256:eca228a2dcdf0e8ce6db4501d14ffd53065bea71cd96778c53a02118931f0863 done
+#5 CACHED
+
+#6 [2/3] RUN apt-get update -q &&     apt-get install -y -q --no-install-recommends     git     cmake     g++     build-essential     libasio-dev     libtinyxml2-dev     libfastcdr-dev     libfastrtps-dev     && rm -rf /var/lib/apt/lists/*
+#6 0.446 Get:1 http://packages.ros.org/ros2/ubuntu jammy InRelease [4682 B]
+#6 0.608 Get:2 http://ports.ubuntu.com/ubuntu-ports jammy InRelease [270 kB]
+#6 0.700 Get:3 http://packages.ros.org/ros2/ubuntu jammy/main Sources [1796 kB]
+#6 1.869 Get:4 http://ports.ubuntu.com/ubuntu-ports jammy-updates InRelease [128 kB]
+#6 2.168 Get:5 http://ports.ubuntu.com/ubuntu-ports jammy-backports InRelease [127 kB]
+#6 2.543 Get:6 http://ports.ubuntu.com/ubuntu-ports jammy-security InRelease [129 kB]
+#6 2.675 Get:7 http://packages.ros.org/ros2/ubuntu jammy/main arm64 Packages [1723 kB]
+#6 2.933 Get:8 http://ports.ubuntu.com/ubuntu-ports jammy/restricted arm64 Packages [24.2 kB]
+#6 2.950 Get:9 http://ports.ubuntu.com/ubuntu-ports jammy/main arm64 Packages [1758 kB]
+#6 3.758 Get:10 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 Packages [17.2 MB]
+#6 6.644 Get:11 http://ports.ubuntu.com/ubuntu-ports jammy/multiverse arm64 Packages [224 kB]
+#6 6.648 Get:12 http://ports.ubuntu.com/ubuntu-ports jammy-updates/restricted arm64 Packages [7201 kB]
+#6 7.965 Get:13 http://ports.ubuntu.com/ubuntu-ports jammy-updates/universe arm64 Packages [1660 kB]
+#6 8.489 Get:14 http://ports.ubuntu.com/ubuntu-ports jammy-updates/multiverse arm64 Packages [63.1 kB]
+#6 8.490 Get:15 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main arm64 Packages [4047 kB]
+#6 8.781 Get:16 http://ports.ubuntu.com/ubuntu-ports jammy-backports/main arm64 Packages [82.4 kB]
+#6 8.789 Get:17 http://ports.ubuntu.com/ubuntu-ports jammy-backports/universe arm64 Packages [33.7 kB]
+#6 8.793 Get:18 http://ports.ubuntu.com/ubuntu-ports jammy-security/universe arm64 Packages [1360 kB]
+#6 9.005 Get:19 http://ports.ubuntu.com/ubuntu-ports jammy-security/restricted arm64 Packages [6967 kB]
+#6 9.720 Get:20 http://ports.ubuntu.com/ubuntu-ports jammy-security/main arm64 Packages [3732 kB]
+#6 10.32 Get:21 http://ports.ubuntu.com/ubuntu-ports jammy-security/multiverse arm64 Packages [40.7 kB]
+#6 10.44 Fetched 48.6 MB in 10s (4719 kB/s)
+#6 10.44 Reading package lists...
+#6 10.98 Reading package lists...
+#6 11.50 Building dependency tree...
+#6 11.65 Reading state information...
+#6 11.76 build-essential is already the newest version (12.9ubuntu3).
+#6 11.76 g++ is already the newest version (4:11.2.0-1ubuntu1).
+#6 11.76 g++ set to manually installed.
+#6 11.76 libtinyxml2-dev is already the newest version (9.0.0+dfsg-3).
+#6 11.76 libtinyxml2-dev set to manually installed.
+#6 11.76 cmake is already the newest version (3.22.1-1ubuntu1.22.04.2).
+#6 11.76 cmake set to manually installed.
+#6 11.76 git is already the newest version (1:2.34.1-1ubuntu1.17).
+#6 11.76 The following additional packages will be installed:
+#6 11.76   libfastcdr1 libfastrtps2.5 libfoonathan-memory-dev libfoonathan-memory0.7.1
+#6 11.76 Suggested packages:
+#6 11.76   libfastrtps-doc fastddsgen
+#6 11.76 Recommended packages:
+#6 11.76   libboost-regex-dev libboost-dev libboost-date-time-dev
+#6 11.79 The following NEW packages will be installed:
+#6 11.79   libasio-dev libfastcdr-dev libfastcdr1 libfastrtps-dev libfastrtps2.5
+#6 11.79   libfoonathan-memory-dev libfoonathan-memory0.7.1
+#6 12.38 0 upgraded, 7 newly installed, 0 to remove and 2 not upgraded.
+#6 12.38 Need to get 2729 kB of archives.
+#6 12.38 After this operation, 15.2 MB of additional disk space will be used.
+#6 12.38 Get:1 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 libasio-dev all 1:1.18.1-1 [352 kB]
+#6 13.80 Get:2 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 libfastcdr1 arm64 1.0.23-1 [23.8 kB]
+#6 13.81 Get:3 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 libfastcdr-dev arm64 1.0.23-1 [19.1 kB]
+#6 13.81 Get:4 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 libfoonathan-memory0.7.1 arm64 0.7.1-4 [49.2 kB]
+#6 13.81 Get:5 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 libfastrtps2.5 arm64 2.5.0+ds-3 [1978 kB]
+#6 14.53 Get:6 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 libfoonathan-memory-dev arm64 0.7.1-4 [60.6 kB]
+#6 14.53 Get:7 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 libfastrtps-dev arm64 2.5.0+ds-3 [246 kB]
+#6 14.67 debconf: delaying package configuration, since apt-utils is not installed
+#6 14.68 Fetched 2729 kB in 3s (985 kB/s)
+#6 14.69 Selecting previously unselected package libasio-dev.
+#6 14.69 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 38456 files and directories currently installed.)
+#6 14.71 Preparing to unpack .../0-libasio-dev_1%3a1.18.1-1_all.deb ...
+#6 14.71 Unpacking libasio-dev (1:1.18.1-1) ...
+#6 14.76 Selecting previously unselected package libfastcdr1:arm64.
+#6 14.77 Preparing to unpack .../1-libfastcdr1_1.0.23-1_arm64.deb ...
+#6 14.77 Unpacking libfastcdr1:arm64 (1.0.23-1) ...
+#6 14.77 Selecting previously unselected package libfastcdr-dev:arm64.
+#6 14.78 Preparing to unpack .../2-libfastcdr-dev_1.0.23-1_arm64.deb ...
+#6 14.78 Unpacking libfastcdr-dev:arm64 (1.0.23-1) ...
+#6 14.79 Selecting previously unselected package libfoonathan-memory0.7.1:arm64.
+#6 14.79 Preparing to unpack .../3-libfoonathan-memory0.7.1_0.7.1-4_arm64.deb ...
+#6 14.79 Unpacking libfoonathan-memory0.7.1:arm64 (0.7.1-4) ...
+#6 14.80 Selecting previously unselected package libfastrtps2.5:arm64.
+#6 14.80 Preparing to unpack .../4-libfastrtps2.5_2.5.0+ds-3_arm64.deb ...
+#6 14.80 Unpacking libfastrtps2.5:arm64 (2.5.0+ds-3) ...
+#6 14.83 Selecting previously unselected package libfoonathan-memory-dev:arm64.
+#6 14.83 Preparing to unpack .../5-libfoonathan-memory-dev_0.7.1-4_arm64.deb ...
+#6 14.83 Unpacking libfoonathan-memory-dev:arm64 (0.7.1-4) ...
+#6 14.84 Selecting previously unselected package libfastrtps-dev:arm64.
+#6 14.84 Preparing to unpack .../6-libfastrtps-dev_2.5.0+ds-3_arm64.deb ...
+#6 14.84 Unpacking libfastrtps-dev:arm64 (2.5.0+ds-3) ...
+#6 14.88 Setting up libfoonathan-memory0.7.1:arm64 (0.7.1-4) ...
+#6 14.89 Setting up libfastcdr1:arm64 (1.0.23-1) ...
+#6 14.89 Setting up libfastrtps2.5:arm64 (2.5.0+ds-3) ...
+#6 14.89 Setting up libasio-dev (1:1.18.1-1) ...
+#6 14.89 Setting up libfoonathan-memory-dev:arm64 (0.7.1-4) ...
+#6 14.89 Setting up libfastcdr-dev:arm64 (1.0.23-1) ...
+#6 14.90 Setting up libfastrtps-dev:arm64 (2.5.0+ds-3) ...
+#6 14.90 Processing triggers for libc-bin (2.35-0ubuntu3.13) ...
+#6 DONE 14.9s
+
+#7 [3/3] RUN git clone --depth 1 --branch v2.4.2         https://github.com/eProsima/Micro-XRCE-DDS-Agent.git /tmp/xrce_agent &&     cd /tmp/xrce_agent &&     cmake -S . -B build         -DCMAKE_BUILD_TYPE=Release         -DCMAKE_INSTALL_PREFIX=/usr/local &&     cmake --build build --parallel 2 &&     cmake --install build &&     ldconfig &&     rm -rf /tmp/xrce_agent
+#7 0.101 Cloning into '/tmp/xrce_agent'...
+#7 1.077 Note: switching to '57d086216d01ec43121845d385894a25987f8a2c'.
+#7 1.077 
+#7 1.077 You are in 'detached HEAD' state. You can look around, make experimental
+#7 1.077 changes and commit them, and you can discard any commits you make in this
+#7 1.077 state without impacting any branches by switching back to a branch.
+#7 1.077 
+#7 1.077 If you want to create a new branch to retain commits you create, you may
+#7 1.077 do so (now or later) by using -c with the switch command. Example:
+#7 1.077 
+#7 1.077   git switch -c <new-branch-name>
+#7 1.077 
+#7 1.077 Or undo this operation with:
+#7 1.077 
+#7 1.077   git switch -
+#7 1.077 
+#7 1.077 Turn off this advice by setting config variable advice.detachedHead to false
+#7 1.077 
+#7 1.136 -- The C compiler identification is GNU 11.4.0
+#7 1.140 -- Detecting C compiler ABI info
+#7 1.170 -- Detecting C compiler ABI info - done
+#7 1.174 -- Check for working C compiler: /usr/bin/cc - skipped
+#7 1.174 -- Detecting C compile features
+#7 1.174 -- Detecting C compile features - done
+#7 1.200 -- The CXX compiler identification is GNU 11.4.0
+#7 1.203 -- Detecting CXX compiler ABI info
+#7 1.236 -- Detecting CXX compiler ABI info - done
+#7 1.240 -- Check for working CXX compiler: /usr/bin/c++ - skipped
+#7 1.240 -- Detecting CXX compile features
+#7 1.241 -- Detecting CXX compile features - done
+#7 1.261 -- Looking for pthread.h
+#7 1.288 -- Looking for pthread.h - found
+#7 1.288 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+#7 1.314 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+#7 1.315 -- Found Threads: TRUE  
+#7 1.319 -- Configuring done
+#7 1.322 -- Generating done
+#7 1.322 -- Build files have been written to: /tmp/xrce_agent/build
+#7 1.339 [  2%] Creating directories for 'microxrcedds_client'
+#7 1.340 [  5%] Creating directories for 'fastcdr'
+#7 1.362 [  8%] Performing download step (git clone) for 'microxrcedds_client'
+#7 1.362 [ 11%] Performing download step (git clone) for 'fastcdr'
+#7 1.370 Cloning into 'fastcdr'...
+#7 1.370 Cloning into 'microxrcedds_client'...
+#7 3.033 HEAD is now at 7903452 Bump to Fast CDR v1.1.1 (#159)
+#7 3.053 [ 14%] Performing update step for 'fastcdr'
+#7 3.062 [ 17%] No patch step for 'fastcdr'
+#7 3.071 [ 20%] Performing configure step for 'fastcdr'
+#7 3.075 loading initial cache file /tmp/xrce_agent/build/fastcdr/tmp/fastcdr-cache-Release.cmake
+#7 3.108 -- The CXX compiler identification is GNU 11.4.0
+#7 3.114 -- Detecting CXX compiler ABI info
+#7 3.152 -- Detecting CXX compiler ABI info - done
+#7 3.155 -- Check for working CXX compiler: /usr/bin/c++ - skipped
+#7 3.156 -- Detecting CXX compile features
+#7 3.156 -- Detecting CXX compile features - done
+#7 3.156 -- Configuring Fast CDR
+#7 3.156 -- Version: 1.1.1
+#7 3.156 -- To change the version modify the file configure.ac
+#7 3.157 -- Performing Test SUPPORTS_NOTFOUND
+#7 3.175 HEAD is now at 0c6743f Release v2.4.2
+#7 3.191 -- Performing Test SUPPORTS_NOTFOUND - Success
+#7 3.191 -- Enforced cxx_std_11 CMake feature
+#7 3.192 -- Looking for C++ include sys/types.h
+#7 3.192 [ 23%] Performing update step for 'microxrcedds_client'
+#7 3.200 [ 26%] No patch step for 'microxrcedds_client'
+#7 3.209 [ 29%] Performing configure step for 'microxrcedds_client'
+#7 3.211 loading initial cache file /tmp/xrce_agent/build/microxrcedds_client/tmp/microxrcedds_client-cache-Release.cmake
+#7 3.225 -- Looking for C++ include sys/types.h - found
+#7 3.225 -- Looking for C++ include stdint.h
+#7 3.233 -- The C compiler identification is GNU 11.4.0
+#7 3.236 -- Detecting C compiler ABI info
+#7 3.257 -- Looking for C++ include stdint.h - found
+#7 3.257 -- Looking for C++ include stddef.h
+#7 3.262 -- Detecting C compiler ABI info - done
+#7 3.266 -- Check for working C compiler: /usr/bin/cc - skipped
+#7 3.266 -- Detecting C compile features
+#7 3.266 -- Detecting C compile features - done
+#7 3.287 -- Looking for C++ include stddef.h - found
+#7 3.287 -- Check size of long double
+#7 3.287 -- The CXX compiler identification is GNU 11.4.0
+#7 3.290 -- Detecting CXX compiler ABI info
+#7 3.320 -- Detecting CXX compiler ABI info - done
+#7 3.320 -- Check size of long double - done
+#7 3.321 -- Check size of __float128
+#7 3.324 -- Check for working CXX compiler: /usr/bin/c++ - skipped
+#7 3.325 -- Detecting CXX compile features
+#7 3.325 -- Detecting CXX compile features - done
+#7 3.335 -- Configuring done
+#7 3.337 -- Generating done
+#7 3.337 -- Build files have been written to: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build
+#7 3.338 -- Check size of __float128 - failed
+#7 3.345 [ 32%] Performing build step for 'microxrcedds_client'
+#7 3.356 -- The C compiler identification is GNU 11.4.0
+#7 3.359 [  6%] Creating directories for 'microcdr'
+#7 3.359 -- Detecting C compiler ABI info
+#7 3.381 [ 12%] Performing download step (git clone) for 'microcdr'
+#7 3.385 -- Detecting C compiler ABI info - done
+#7 3.387 Cloning into 'microcdr'...
+#7 3.389 -- Check for working C compiler: /usr/bin/cc - skipped
+#7 3.389 -- Detecting C compile features
+#7 3.389 -- Detecting C compile features - done
+#7 3.394 -- Configuring done
+#7 3.396 -- Generating done
+#7 3.396 -- Build files have been written to: /tmp/xrce_agent/build/fastcdr/src/fastcdr-build
+#7 3.403 [ 35%] Performing build step for 'fastcdr'
+#7 3.417 [ 14%] Building CXX object src/cpp/CMakeFiles/fastcdr.dir/Cdr.cpp.o
+#7 3.792 [ 28%] Building CXX object src/cpp/CMakeFiles/fastcdr.dir/FastCdr.cpp.o
+#7 4.003 [ 42%] Building CXX object src/cpp/CMakeFiles/fastcdr.dir/FastBuffer.cpp.o
+#7 4.029 [ 57%] Building CXX object src/cpp/CMakeFiles/fastcdr.dir/exceptions/Exception.cpp.o
+#7 4.083 [ 71%] Building CXX object src/cpp/CMakeFiles/fastcdr.dir/exceptions/NotEnoughMemoryException.cpp.o
+#7 4.140 [ 85%] Building CXX object src/cpp/CMakeFiles/fastcdr.dir/exceptions/BadParamException.cpp.o
+#7 4.198 [100%] Linking CXX shared library libfastcdr.so
+#7 4.232 [100%] Built target fastcdr
+#7 4.243 [ 38%] Performing install step for 'fastcdr'
+#7 4.256 Consolidate compiler generated dependencies of target fastcdr
+#7 4.258 HEAD is now at 3d1b177 Release v2.0.1
+#7 4.261 [100%] Built target fastcdr
+#7 4.268 Install the project...
+#7 4.270 -- Install configuration: "Release"
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/FastCdr.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/fastcdr_dll.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/Cdr.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/eProsima_auto_link.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/exceptions
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/exceptions/BadParamException.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/exceptions/NotEnoughMemoryException.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/exceptions/Exception.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/FastBuffer.h
+#7 4.271 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/include/fastcdr/config.h
+#7 4.272 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/lib/libfastcdr.so.1.1.1
+#7 4.272 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/lib/libfastcdr.so
+#7 4.272 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/lib/cmake/fastcdr/fastcdr-shared-targets.cmake
+#7 4.272 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/lib/cmake/fastcdr/fastcdr-shared-targets-release.cmake
+#7 4.272 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/lib/cmake/fastcdr/fastcdr-config.cmake
+#7 4.272 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/lib/cmake/fastcdr/fastcdr-config-version.cmake
+#7 4.272 -- Installing: /tmp/xrce_agent/build/temp_install/fastcdr-1.1.1/share/fastcdr/LICENSE
+#7 4.275 [ 18%] Performing update step for 'microcdr'
+#7 4.278 [ 41%] Performing test step for 'fastcdr'
+#7 4.283 [ 25%] No patch step for 'microcdr'
+#7 4.287 [ 44%] Completed 'fastcdr'
+#7 4.292 [ 31%] Performing configure step for 'microcdr'
+#7 4.295 loading initial cache file /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/microcdr/tmp/microcdr-cache-Release.cmake
+#7 4.298 [ 44%] Built target fastcdr
+#7 4.305 [ 47%] Creating directories for 'fastdds'
+#7 4.317 -- The C compiler identification is GNU 11.4.0
+#7 4.321 -- Detecting C compiler ABI info
+#7 4.329 [ 50%] Performing download step (git clone) for 'fastdds'
+#7 4.335 Cloning into 'fastdds'...
+#7 4.348 -- Detecting C compiler ABI info - done
+#7 4.351 -- Check for working C compiler: /usr/bin/cc - skipped
+#7 4.352 -- Detecting C compile features
+#7 4.352 -- Detecting C compile features - done
+#7 4.374 -- The CXX compiler identification is GNU 11.4.0
+#7 4.377 -- Detecting CXX compiler ABI info
+#7 4.406 -- Detecting CXX compiler ABI info - done
+#7 4.409 -- Check for working CXX compiler: /usr/bin/c++ - skipped
+#7 4.410 -- Detecting CXX compile features
+#7 4.410 -- Detecting CXX compile features - done
+#7 4.414 -- Configuring done
+#7 4.415 -- Generating done
+#7 4.415 -- Build files have been written to: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build
+#7 4.422 [ 37%] Performing build step for 'microcdr'
+#7 4.434 [ 12%] Creating directories for 'ucdr'
+#7 4.454 [ 25%] No download step for 'ucdr'
+#7 4.461 [ 37%] No update step for 'ucdr'
+#7 4.468 [ 50%] No patch step for 'ucdr'
+#7 4.475 [ 62%] Performing configure step for 'ucdr'
+#7 4.478 loading initial cache file /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build/ucdr-prefix/tmp/ucdr-cache-Release.cmake
+#7 4.481 -- Configuring done
+#7 4.483 -- Generating done
+#7 4.483 -- Build files have been written to: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build
+#7 4.488 [ 75%] Performing build step for 'ucdr'
+#7 4.500 [ 16%] Building C object CMakeFiles/microcdr.dir/src/c/common.c.o
+#7 4.524 [ 33%] Building C object CMakeFiles/microcdr.dir/src/c/types/basic.c.o
+#7 4.751 [ 50%] Building C object CMakeFiles/microcdr.dir/src/c/types/string.c.o
+#7 4.765 [ 66%] Building C object CMakeFiles/microcdr.dir/src/c/types/array.c.o
+#7 4.844 [ 83%] Building C object CMakeFiles/microcdr.dir/src/c/types/sequence.c.o
+#7 4.891 [100%] Linking C shared library libmicrocdr.so
+#7 4.909 [100%] Built target microcdr
+#7 4.917 No install step for 'ucdr'
+#7 4.924 Completed 'ucdr'
+#7 4.934 Built target ucdr
+#7 4.941 [ 43%] Performing install step for 'microcdr'
+#7 4.951 Consolidate compiler generated dependencies of target microcdr
+#7 4.954 [100%] Built target microcdr
+#7 4.960 Install the project...
+#7 4.962 -- Install configuration: "Release"
+#7 4.962 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0.1
+#7 4.962 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/microcdr.h
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/visibility.h
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/config.h
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake
+#7 4.963 -- Installing: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake
+#7 4.969 [ 50%] Completed 'microcdr'
+#7 4.978 [ 50%] Built target microcdr
+#7 4.985 [ 56%] Creating directories for 'uclient'
+#7 5.005 [ 62%] No download step for 'uclient'
+#7 5.012 [ 68%] No update step for 'uclient'
+#7 5.019 [ 75%] No patch step for 'uclient'
+#7 5.026 [ 81%] Performing configure step for 'uclient'
+#7 5.028 loading initial cache file /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/tmp/uclient-cache-Release.cmake
+#7 5.032 -- Looking for pthread.h
+#7 5.058 -- Looking for pthread.h - found
+#7 5.058 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+#7 5.084 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+#7 5.084 -- Found Threads: TRUE  
+#7 5.085 -- Configuring done
+#7 5.089 -- Generating done
+#7 5.090 -- Build files have been written to: /tmp/xrce_agent/build/microxrcedds_client/src/microxrcedds_client-build
+#7 5.095 [ 87%] Performing build step for 'uclient'
+#7 5.108 [  2%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_best_effort_stream.c.o
+#7 5.120 [  5%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_reliable_stream.c.o
+#7 5.150 [  8%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_best_effort_stream.c.o
+#7 5.164 [ 11%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_reliable_stream.c.o
+#7 5.201 [ 14%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_storage.c.o
+#7 5.220 [ 17%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_id.c.o
+#7 5.232 [ 20%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/seq_num.c.o
+#7 5.243 [ 23%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session.c.o
+#7 5.325 [ 26%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session_info.c.o
+#7 5.348 [ 29%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/submessage.c.o
+#7 5.361 [ 32%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/object_id.c.o
+#7 5.372 [ 35%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_types.c.o
+#7 5.546 [ 38%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_header.c.o
+#7 5.559 [ 41%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_subheader.c.o
+#7 5.570 [ 44%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/util/time.c.o
+#7 5.582 [ 47%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/util/ping.c.o
+#7 5.606 [ 50%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/common_create_entities.c.o
+#7 5.622 [ 52%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_ref.c.o
+#7 5.644 [ 55%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_xml.c.o
+#7 5.667 [ 58%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_bin.c.o
+#7 5.697 [ 61%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/read_access.c.o
+#7 5.719 [ 64%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/write_access.c.o
+#7 5.751 [ 67%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/stream_framing/stream_framing_protocol.c.o
+#7 5.794 [ 70%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport.c.o
+#7 5.811 [ 73%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport_posix.c.o
+#7 5.834 [ 76%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport.c.o
+#7 5.862 [ 79%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport_posix.c.o
+#7 5.887 [ 82%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport.c.o
+#7 5.906 [ 85%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport_posix.c.o
+#7 5.924 [ 88%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/ip_posix.c.o
+#7 5.939 [ 91%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/discovery.c.o
+#7 5.965 [ 94%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/transport/udp_transport_datagram_posix.c.o
+#7 5.986 [ 97%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/custom/custom_transport.c.o
+#7 6.003 [100%] Linking C shared library libmicroxrcedds_client.so
+#7 6.026 [100%] Built target microxrcedds_client
+#7 6.034 No install step for 'uclient'
+#7 6.041 Completed 'uclient'
+#7 6.050 Built target uclient
+#7 6.057 [ 52%] Performing install step for 'microxrcedds_client'
+#7 6.070 Consolidate compiler generated dependencies of target microxrcedds_client
+#7 6.075 [100%] Built target microxrcedds_client
+#7 6.081 Install the project...
+#7 6.083 -- Install configuration: "Release"
+#7 6.084 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so.2.4.2
+#7 6.084 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so.2.4
+#7 6.084 -- Set runtime path of "/tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so.2.4.2" to ""
+#7 6.084 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so
+#7 6.084 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client
+#7 6.084 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile
+#7 6.084 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/multithread
+#7 6.084 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/multithread/multithread.h
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_posix.h
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_windows.h
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport.h
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_posix_nopoll.h
+#7 6.085 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_rtems_bsd_net.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_freertos_plus_tcp.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_freertos_plus_tcp.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_windows.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_rtems_bsd_net.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix_nopoll.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/ip.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/can
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/can/can_transport_posix.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/can/can_transport.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/custom
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/custom/custom_transport.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport_posix.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport_platform.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport_rtems_bsd_net.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/stream_framing
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/stream_framing/stream_framing_protocol.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/discovery
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/discovery/discovery.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/defines.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/client.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/transport.h
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session
+#7 6.086 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/session.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/session_info.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/write_access.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/create_entities_ref.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/common_create_entities.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/stream_storage.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/input_best_effort_stream.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/output_best_effort_stream.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/reliable_stream.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/stream_id.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/input_reliable_stream.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/output_reliable_stream.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/seq_num.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/object_id.h
+#7 6.087 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/create_entities_xml.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/time_sync.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/read_access.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/create_entities_bin.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/communication
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/communication/communication.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/type
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/type/xrce_types.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/visibility.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/util
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/util/ping.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/util/time.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/include/uxr/client/config.h
+#7 6.088 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientTargets.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientTargets-release.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientConfig.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientConfigVersion.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib/libmicrocdr.so.2.0.1
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib/libmicrocdr.so.2.0
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib/libmicrocdr.so
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include
+#7 6.089 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr
+#7 6.090 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr/microcdr.h
+#7 6.090 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr/config.h
+#7 6.090 -- Installing: /tmp/xrce_agent/build/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr/visibility.h
+#7 6.095 [ 55%] Completed 'microxrcedds_client'
+#7 6.105 [ 55%] Built target microxrcedds_client
+#7 23.16 fatal: invalid reference: 2.12.x
+#7 23.16 CMake Error at /tmp/xrce_agent/build/fastdds/tmp/fastdds-gitclone.cmake:40 (message):
+#7 23.16   Failed to checkout tag: '2.12.x'
+#7 23.16 
+#7 23.16 
+#7 23.16 gmake[2]: *** [CMakeFiles/fastdds.dir/build.make:101: fastdds/src/fastdds-stamp/fastdds-download] Error 1
+#7 23.16 gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/fastdds.dir/all] Error 2
+#7 23.16 gmake: *** [Makefile:91: all] Error 2
+#7 ERROR: process "/bin/sh -c git clone --depth 1 --branch v2.4.2         https://github.com/eProsima/Micro-XRCE-DDS-Agent.git /tmp/xrce_agent &&     cd /tmp/xrce_agent &&     cmake -S . -B build         -DCMAKE_BUILD_TYPE=Release         -DCMAKE_INSTALL_PREFIX=/usr/local &&     cmake --build build --parallel 2 &&     cmake --install build &&     ldconfig &&     rm -rf /tmp/xrce_agent" did not complete successfully: exit code: 2
+------
+ > [3/3] RUN git clone --depth 1 --branch v2.4.2         https://github.com/eProsima/Micro-XRCE-DDS-Agent.git /tmp/xrce_agent &&     cd /tmp/xrce_agent &&     cmake -S . -B build         -DCMAKE_BUILD_TYPE=Release         -DCMAKE_INSTALL_PREFIX=/usr/local &&     cmake --build build --parallel 2 &&     cmake --install build &&     ldconfig &&     rm -rf /tmp/xrce_agent:
+6.095 [ 55%] Completed 'microxrcedds_client'
+6.105 [ 55%] Built target microxrcedds_client
+23.16 fatal: invalid reference: 2.12.x
+23.16 CMake Error at /tmp/xrce_agent/build/fastdds/tmp/fastdds-gitclone.cmake:40 (message):
+23.16   Failed to checkout tag: '2.12.x'
+23.16 
+23.16 
+23.16 gmake[2]: *** [CMakeFiles/fastdds.dir/build.make:101: fastdds/src/fastdds-stamp/fastdds-download] Error 1
+23.16 gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/fastdds.dir/all] Error 2
+23.16 gmake: *** [Makefile:91: all] Error 2
+------
+xrce_agent.Dockerfile:17
+
+--------------------
+
+  16 |     
+
+  17 | >>> RUN git clone --depth 1 --branch v2.4.2 \
+
+  18 | >>>         https://github.com/eProsima/Micro-XRCE-DDS-Agent.git /tmp/xrce_agent && \
+
+  19 | >>>     cd /tmp/xrce_agent && \
+
+  20 | >>>     cmake -S . -B build \
+
+  21 | >>>         -DCMAKE_BUILD_TYPE=Release \
+
+  22 | >>>         -DCMAKE_INSTALL_PREFIX=/usr/local && \
+
+  23 | >>>     cmake --build build --parallel 2 && \
+
+  24 | >>>     cmake --install build && \
+
+  25 | >>>     ldconfig && \
+
+  26 | >>>     rm -rf /tmp/xrce_agent
+
+  27 |     
+
+--------------------
+
+failed to solve: process "/bin/sh -c git clone --depth 1 --branch v2.4.2         https://github.com/eProsima/Micro-XRCE-DDS-Agent.git /tmp/xrce_agent &&     cd /tmp/xrce_agent &&     cmake -S . -B build         -DCMAKE_BUILD_TYPE=Release         -DCMAKE_INSTALL_PREFIX=/usr/local &&     cmake --build build --parallel 2 &&     cmake --install build &&     ldconfig &&     rm -rf /tmp/xrce_agent" did not complete successfully: exit code: 2
+
