@@ -55,3 +55,30 @@ Main ongoing tasks:
 
 SkyEdge Team
 Paichai University
+
+---
+
+## Team Operation Rules
+
+### GitHub Usage
+
+- Issues: 해야 할 일 / 막힌 일 / 담당자 관리
+- Projects: 전체 일정표 및 진행 상태 관리
+- Pull Requests: 코드 병합 전 리뷰
+- Commits: 실제 수정 기록
+- docs/test-logs: 실험 사진, 영상, 로그 기록
+- docs/meeting-notes: 회의 결정사항 기록
+- docs/master-schedule: 전체 마스터 일정 관리
+- docs/templates: 회의록, 실험기록지, 수기기록지 양식
+
+### Required Record Rule
+
+Every task must leave at least one of the following records:
+
+1. GitHub Issue comment
+2. Commit
+3. Test log
+4. Meeting note
+5. Experiment record
+6. Photo or video evidence
+
